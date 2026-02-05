@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cinema-unlimited-196c2fff.zappy5.app/sitemap.xml
